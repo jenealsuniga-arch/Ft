@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "FT12-LzuF.aternos.me:51617",
+    "ip": "FT12-LzuF.aternos.me",
     "port": 51617 ,
     "version": "",
     "try-creative": false
